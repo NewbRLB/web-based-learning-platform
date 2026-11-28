@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nodewise | Learn IT skills</title>
+<meta name="description" content="Nodewise is a learning platform for hands-on IT skills: networking, cybersecurity, databases, programming, modeling, AI and IT support.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+<div class="banner" id="banner">
+  <div class="banner-in">
+    <span>New: Programming Basics with Java is now open for enrollment.</span>
+    <a href="#courses">See the course</a>
+    <button class="banner-x" id="bannerClose" aria-label="Dismiss announcement">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg>
+    </button>
+  </div>
+</div>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top" aria-label="Nodewise home">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#0B1626"/><circle cx="9" cy="23" r="3" fill="#36E0A4"/><circle cx="17" cy="10" r="3" fill="#36E0A4"/><circle cx="25" cy="23" r="3" fill="#36E0A4"/><path d="M9 23L17 10L25 23" stroke="#36E0A4" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>
+      <span>Nodewise</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#subjects">Subjects</a>
+      <a href="#courses">Courses</a>
+      <a href="#learning">My learning</a>
+    </nav>
+    <div class="hdr-cta">
+      <button class="btn btn-ghost" data-open-modal="login">Log in</button>
+      <button class="btn btn-mint" data-open-modal="signup">Start free</button>
+      <div class="hdr-user js-signed-in" hidden>
+        <span class="av js-user-av" aria-hidden="true"></span>
+        <span class="hdr-hi">Hi, <b class="js-user-name"></b></span>
+        <button class="btn btn-line js-logout" type="button">Log out</button>
+      </div>
+    </div>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg class="ic-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+      <svg class="ic-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#subjects">Subjects</a>
+    <a href="#courses">Courses</a>
+    <a href="#learning">My learning</a>
+    <a href="#faq">FAQ</a>
+    <div class="mm-cta">
+      <button class="btn btn-line" data-open-modal="login">Log in</button>
+      <button class="btn btn-mint" data-open-modal="signup">Start free</button>
+      <div class="hdr-user js-signed-in" hidden>
+        <span class="av js-user-av" aria-hidden="true"></span>
+        <span class="hdr-hi">Hi, <b class="js-user-name"></b></span>
+        <button class="btn btn-line js-logout" type="button">Log out</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero on-dark">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow"><i></i>Free to start · Self-paced · Hands-on</p>
+        <h1>Learn the IT skills that <em>run the world.</em></h1>
+        <p class="lead">Nodewise teaches IT from the ground up, with courses in support, networking, security, databases, programming, modeling and AI.</p>
+        <form class="hero-search" id="heroSearchForm">
+          <label class="sr" for="hs">Search courses</label>
+          <input id="hs" type="search" placeholder="Search Python, SQL, security, support…" autocomplete="off">
+          <button type="submit" class="btn btn-mint">Search</button>
+        </form>
+        <div class="hero-cta">
+          <button class="btn btn-line" data-open-modal="signup">Create a free account</button>
+          <a class="btn btn-line" href="#courses">Explore courses</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>Learn in browser</strong>Nothing to install, ever</li>
+          <li><strong>Self-paced</strong>Learn around your schedule</li>
+          <li><strong>Free beginner courses</strong>Start with no card</li>
+        </ul>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 520 440" fill="none">
+          <g stroke="#36E0A4" stroke-width="1.6" opacity=".7">
+            <line class="flow" x1="260" y1="220" x2="88" y2="96"/>
+            <line class="flow" x1="260" y1="220" x2="260" y2="46"/>
+            <line class="flow" x1="260" y1="220" x2="438" y2="92"/>
+            <line class="flow" x1="260" y1="220" x2="462" y2="300"/>
+            <line class="flow" x1="260" y1="220" x2="262" y2="396"/>
+            <line class="flow" x1="260" y1="220" x2="66" y2="316"/>
+            <line x1="88" y1="96" x2="260" y2="46" opacity=".4"/>
+            <line x1="260" y1="46" x2="438" y2="92" opacity=".4"/>
+            <line x1="438" y1="92" x2="462" y2="300" opacity=".4"/>
+            <line x1="66" y1="316" x2="88" y2="96" opacity=".4"/>
+          </g>
+          <circle class="pulse" cx="260" cy="220" r="62" fill="#36E0A4" opacity=".25"/>
+          <circle cx="260" cy="220" r="42" fill="#12233A" stroke="#36E0A4" stroke-width="2.5"/>
+          <path d="M244 220h32M268 211l9 9-9 9M252 211l-9 9 9 9" stroke="#36E0A4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="#12233A" stroke="#36E0A4" stroke-width="2">
+            <circle cx="88" cy="96" r="22"/><circle cx="260" cy="46" r="22"/><circle cx="438" cy="92" r="22"/>
+            <circle cx="462" cy="300" r="22"/><circle cx="262" cy="396" r="22"/><circle cx="66" cy="316" r="22"/>
+          </g>
+          <g fill="#FFB84D">
+            <rect x="80" y="88" width="16" height="16" rx="4"/><rect x="430" y="84" width="16" height="16" rx="4"/><rect x="254" y="388" width="16" height="16" rx="4"/>
+          </g>
+          <g fill="#B7C6D6" font-family="ui-monospace,Menlo,monospace" font-size="12">
+            <text x="260" y="268" text-anchor="middle" fill="#36E0A4">IT</text>
+            <text x="88" y="136" text-anchor="middle">code</text>
+            <text x="260" y="86" text-anchor="middle">security</text>
+            <text x="438" y="132" text-anchor="middle">database</text>
+            <text x="462" y="340" text-anchor="middle">data</text>
+            <text x="262" y="436" text-anchor="middle">support</text>
+            <text x="66" y="356" text-anchor="middle">AI</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="subjects" aria-labelledby="subj-h">
+    <div class="wrap subjects-wrap">
+      <h2 id="subj-h">Courses</h2>
+      <div class="subjects" id="subjectGrid"></div>
+      <div class="subjects-cta"><button class="btn btn-line" id="exploreAll">Explore full catalog</button></div>
+    </div>
+  </section>
+
+  <section class="sec" id="courses" aria-labelledby="cat-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Course catalog</p>
+        <h2 id="cat-h">Find your next skill.</h2>
+        <p class="sub">Search by topic, narrow by category and level, and save the courses you want to come back to.</p>
+      </div>
+
+      <div class="filter-panel">
+      <div class="toolbar">
+        <div class="search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <label class="sr" for="cs">Search courses</label>
+          <input id="cs" type="search" placeholder="Search courses, e.g. Python, SQL, security" autocomplete="off">
+        </div>
+        <button class="saved-toggle" id="savedToggle" aria-pressed="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+          Saved (<span id="savedCount">0</span>)
+        </button>
+      </div>
+
+      <p class="pills-label">Category</p>
+      <div class="pills" id="catPills" role="group" aria-label="Filter by category"></div>
+      <p class="pills-label">Level</p>
+      <div class="pills" id="levelPills" role="group" aria-label="Filter by level"></div>
+      </div>
+
+      <p class="count" id="resultsText" role="status" aria-live="polite"></p>
+      <div class="grid" id="courseGrid"></div>
+
+      <div class="empty" id="emptyState" hidden>
+        <h3>No courses match yet</h3>
+        <p>Try a different search term, or clear the filters to see everything.</p>
+        <button class="btn btn-dark" id="clearFilters">Clear filters</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="learning" aria-labelledby="learn-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">My learning</p>
+        <h2 id="learn-h">Pick up where you left off.</h2>
+        <p class="sub">Your lessons, activities and badges are tracked here. Progress is saved in this browser.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong id="stCourses">0</strong><span>Courses in progress</span></div>
+        <div class="stat"><strong id="stLessons">0</strong><span>Lessons completed</span></div>
+        <div class="stat"><strong id="stHours">0</strong><span>Hours learned</span></div>
+        <div class="stat"><strong id="stBadges">0</strong><span>Badges earned</span></div>
+      </div>
+      <div class="learn">
+        <div class="continue on-dark" id="continueCard"></div>
+        <div class="mylist">
+          <h3>Your courses</h3>
+          <ul id="myCourses"></ul>
+          <div class="mylist-foot"><button class="linkbtn-dark" id="resetAll">Reset all progress</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-h">Questions, answered.</h2>
+      </div>
+      <div class="faq" id="faqList"></div>
+    </div>
+  </section>
+
+  <section class="cta on-dark">
+    <div class="wrap">
+      <h2>Your first lesson is five minutes away.</h2>
+      <p>Create a free account, pick a beginner course in support, security, databases, coding or modeling, and start today.</p>
+      <div class="hero-cta">
+        <button class="btn btn-mint" data-open-modal="signup">Start free</button>
+        <a class="btn btn-line" href="#courses">Browse courses</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <a class="brand" href="#top" style="color:#fff" aria-label="Nodewise home">
+          <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#12233A"/><circle cx="9" cy="23" r="3" fill="#36E0A4"/><circle cx="17" cy="10" r="3" fill="#36E0A4"/><circle cx="25" cy="23" r="3" fill="#36E0A4"/><path d="M9 23L17 10L25 23" stroke="#36E0A4" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>
+          <span>Nodewise</span>
+        </a>
+        <p class="ftr-blurb">Practical IT education, from support and networking to security, databases, programming and AI, that you can use from any browser.</p>
+        <form class="news" id="newsForm" novalidate>
+          <label class="sr" for="nl">Email for the newsletter</label>
+          <input id="nl" type="text" placeholder="Your email" autocomplete="email">
+          <button type="submit" class="btn btn-mint">Join</button>
+        </form>
+        <p class="news-msg" id="newsMsg" role="status" hidden></p>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="#courses">Courses</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Teach</h4>
+        <ul>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#faq">FAQ</a></li>
+          <li><button class="linkbtn" data-open-modal="login">Log in</button></li>
+          <li><button class="linkbtn" data-open-modal="signup">Create account</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr-bot">
+      <span>© 2026 Nodewise. Learn IT skills for the real world.</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+
+<div class="viewer" id="cpOverlay" role="dialog" aria-modal="true" aria-labelledby="vTitle" tabindex="-1" data-modal hidden>
+  <header class="v-head">
+    <div class="v-brand" aria-hidden="true">
+      <svg width="32" height="32" viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#0B1626"/><circle cx="9" cy="23" r="3" fill="#36E0A4"/><circle cx="17" cy="10" r="3" fill="#36E0A4"/><circle cx="25" cy="23" r="3" fill="#36E0A4"/><path d="M9 23L17 10L25 23" stroke="#36E0A4" stroke-width="1.8" fill="none" stroke-linejoin="round"/></svg>
+      <span>Node<br>wise</span>
+    </div>
+    <span class="v-div"></span>
+    <div class="v-ttl"><span class="v-kicker">Course</span><h2 class="v-title" id="vTitle"></h2></div>
+    <div class="v-hprog" aria-hidden="true"><div class="v-hbar"><i id="vHeadBar"></i></div><b id="vHeadPct">0%</b></div>
+    <div class="v-actions">
+      <button class="v-ico is-on" id="vBtnOutline" aria-label="Course outline" aria-pressed="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5c3-1.5 6-1.5 10 1 4-2.5 7-2.5 10-1v14c-3-1.5-6-1.5-10 1-4-2.5-7-2.5-10-1z"/><path d="M12 6v14"/></svg>
+      </button>
+      <button class="v-ico" id="vBtnProgress" aria-label="My progress" aria-pressed="false">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 17v-6"/><path d="M12 17V7"/><path d="M16 17v-4"/></svg>
+      </button>
+      <button class="v-ico" id="cpClose" aria-label="Close course">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="v-body" id="vBody">
+    <aside class="v-side" id="vSide" aria-label="Course navigation">
+      <div class="v-tabs">
+        <div class="v-tab-h" id="tabOutline">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6"/><path d="M9 12h6"/><path d="M9 16h4"/></svg>
+          Course outline
+        </div>
+      </div>
+      <div class="v-pane" id="paneOutline">
+        <div class="v-search">
+          <label class="sr" for="vSearch">Search course outline</label>
+          <input id="vSearch" type="search" placeholder="Search course outline" autocomplete="off">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </div>
+        <div class="v-overall">
+          <div class="v-overall-top"><span>Course progress</span><b id="vOverallPct">0%</b></div>
+          <div class="bar"><i id="vOverallBar"></i></div>
+        </div>
+        <ul class="outline" id="outline"></ul>
+      </div>
+    </aside>
+
+    <section class="v-main" id="vMain" aria-label="Lesson content">
+      <div class="v-bar">
+        <button class="v-ico sm" id="vToggleSide" aria-label="Show or hide the outline" aria-expanded="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h10"/><path d="M3 18h18"/><path d="M17 9l-3 3 3 3"/></svg>
+        </button>
+        <p class="v-crumb" id="vCrumb"></p>
+        <div class="v-tools">
+          <button class="v-ico sm" id="vDark" aria-label="Dark mode" aria-pressed="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+          </button>
+          <button class="v-ico sm" id="vFind" aria-label="Search the outline">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          </button>
+          <button class="v-ico sm" id="vText" aria-label="Text size: normal">
+            <span class="v-aa" aria-hidden="true">Aa</span>
+          </button>
+          <button class="v-ico sm" id="vFull" aria-label="Full screen" aria-pressed="false">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="v-scroll" id="vScroll">
+        <div class="v-banner" id="vBanner" aria-hidden="true"></div>
+        <article class="v-content" id="vContent"></article>
+      </div>
+      <button class="edge edge-l" id="vPrev" aria-label="Previous topic">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button class="edge edge-r" id="vNext" aria-label="Next topic">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </section>
+  </div>
+</div>
+
+<div class="overlay" id="overlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt" tabindex="-1" id="modal">
+    <button class="x" id="modalClose" aria-label="Close dialog">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg>
+    </button>
+
+    <div id="authView">
+      <h2 id="mt">Create your free account</h2>
+      <div class="seg" role="group" aria-label="Sign up or log in">
+        <button type="button" id="segSignup" class="is-on">Sign up</button>
+        <button type="button" id="segLogin">Log in</button>
+      </div>
+      <form id="authForm" novalidate>
+        <div class="field" id="nameField">
+          <label for="an">Full name</label>
+          <input id="an" class="inp" type="text" autocomplete="name" aria-describedby="an-err">
+          <p class="err" id="an-err" hidden></p>
+        </div>
+        <div class="field">
+          <label for="ae">Email</label>
+          <input id="ae" class="inp" type="text" autocomplete="email" aria-describedby="ae-err">
+          <p class="err" id="ae-err" hidden></p>
+        </div>
+        <div class="field">
+          <label for="ap">Password</label>
+          <input id="ap" class="inp" type="password" autocomplete="current-password" aria-describedby="ap-err">
+          <p class="err" id="ap-err" hidden></p>
+        </div>
+        <div class="form-actions"><button type="submit" class="btn btn-mint wide" id="authSubmit">Create account</button></div>
+        <p class="fine">Your account and progress are saved in this browser. Use at least 8 characters for your password.</p>
+      </form>
+    </div>
+
+    <div class="ok-box" id="authOk" hidden>
+      <div class="tick"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0B1626" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></div>
+      <h3 id="okTitle"></h3>
+      <p id="okBody"></p>
+      <button class="btn btn-dark" id="okDone">Keep exploring</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
